@@ -94,8 +94,6 @@ Finger, M., Flaminio, T., Godo, L., Manyà, F. and Preto, S. 2026. Satisfiabilit
 
 ---
 
----
-
 ## 📄 License
 
 MIT License — © 2026 Sandro Preto
