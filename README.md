@@ -87,6 +87,15 @@ After running, FPLSol displays:
 
 ---
 
+## 📚 Theoretical Foundations
+
+Finger, M., Flaminio, T., Godo, L., Manyà, F. and Preto, S. 2026. Satisfiability for Probability Modalities. In Márton Hajdu, Cláudia Nalon & Martin Suda, editors: *Proceedings of the Workshop on Practical Aspects of Automated Reasoning (PAAR 2026)*, *CEUR Workshop Proceedings* 4241.\
+[ceur-ws.org/Vol-4241/paper5.pdf](https://ceur-ws.org/Vol-4241/paper5.pdf)
+
+---
+
+---
+
 ## 📄 License
 
 MIT License — © 2026 Sandro Preto
